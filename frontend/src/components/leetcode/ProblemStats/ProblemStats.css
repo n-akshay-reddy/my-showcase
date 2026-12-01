@@ -226,15 +226,16 @@
 
 .ps-body {
     display: grid;
-    grid-template-columns: 184px minmax(0, 1fr);
-    gap: 22px;
+    grid-template-columns: 172px minmax(0, 1fr);
+    gap: 16px;
     align-items: center;
+    min-width: 0;
 }
 
 .ps-ring {
     position: relative;
-    width: 184px;
-    height: 184px;
+    width: 172px;
+    height: 172px;
     justify-self: center;
 }
 
@@ -294,13 +295,15 @@
 .ps-levels {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 12px;
+    gap: 10px;
+    min-width: 14px;
 }
 
 .ps-card {
     /* text colour for this level (derived from --c set by the JSX) */
     --lvl-text: color-mix(in srgb, var(--c) 72%, var(--ps-level-mix));
-
+    min-width: 0;
+    padding: 14px;
     position: relative;
     display: flex;
     flex-direction: column;
@@ -660,35 +663,3 @@
         animation: none;
     }
 }
-
-/* Body: reduce unnecessary space around the chart */
-.ps-body {
-    display: grid;
-    grid-template-columns: 172px minmax(0, 1fr);
-    gap: 16px;
-    align-items: center;
-    min-width: 0;
-}
-
-/* Slightly smaller chart gives the difficulty cards more room */
-.ps-ring {
-    position: relative;
-    width: 172px;
-    height: 172px;
-    justify-self: center;
-}
-
-/* Keep all three difficulty cards aligned */
-.ps-levels {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px;
-    min-width: 0;
-}
-
-/* Prevent card content from forcing columns wider */
-.ps-card {
-    min-width: 0;
-    padding: 14px;
-}
-

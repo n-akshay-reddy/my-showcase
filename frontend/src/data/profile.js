@@ -19,7 +19,7 @@ export const profile = [
     },
     {
       name: "Resume",
-      href: "https://n-akshay-reddy.github.io/resume/index.pdf",
+      href: "AkshayKumarReddyNanobolu-Resume.pdf",
       icon: "/quick-nav-bar/resume.svg",
       tooltip: "Resume",
     },
